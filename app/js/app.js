@@ -281,10 +281,9 @@ const TEMPLATES = [
       { param: 'wall', label: 'קיר כלים מאחור (ווים)', type: 'bool', on: 350, off: 0 },
       { param: 'wheelH', label: 'גובה הגלגל כולל התושבת (מ"מ)', type: 'number', min: 60, max: 200 },
     ] },
-  { id: 'trolley', icon: '🗑️', name: 'עגלת מטבח: פחים מתחת, מדפים מעל', desc: 'שולחן פתוח על גלגלים: הפחים עומדים מתחת עם כל הגובה לפתוח מכסה, והרגליים האחוריות נושאות מדף או שניים מעל המשטח למיקסר ולבלנדר.', base: 'kitchen-trolley',
+  { id: 'trolley', icon: '🗑️', name: 'עגלת מטבח: שולחן על גלגלים, הפחים מתחת', desc: 'שולחן פתוח על גלגלים לבית: חגורת קורות בין הרגליים בברגי כיס נסתרים, המשטח מוברג מלמטה. הפחים עומדים מתחת עם כל הגובה לפתוח מכסה; גוררים לשקע כשצריך לעבוד.', base: 'kitchen-trolley',
     features: [
-      { param: 'shelves', label: 'מדפים מעל המשטח', type: 'choice', options: [{ label: 'בלי', value: 0 }, { label: 'מדף אחד', value: 1 }, { label: 'שני מדפים', value: 2 }] },
-      { param: 'shelfUp', label: 'גובה פנוי מתחת לכל מדף (מ"מ)', type: 'number', min: 250, max: 600 },
+      { param: 'topKind', label: 'המשטח', type: 'choice', options: [{ label: 'קרשי אורן', value: 0 }, { label: 'לוח קצבים קנוי', value: 1 }] },
     ] },
   { id: 'jig', icon: '📐', name: 'התקן חיתוך למסור עגול', desc: 'מסילת T לחיתוך ישר וניצב: בסיס, סרגל למסור וווו שנצמד לקרש. נמדד לפי המסור שלך.', base: 'crosscut-jig',
     features: [
