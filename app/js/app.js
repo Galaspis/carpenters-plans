@@ -281,11 +281,10 @@ const TEMPLATES = [
       { param: 'wall', label: 'קיר כלים מאחור (ווים)', type: 'bool', on: 350, off: 0 },
       { param: 'wheelH', label: 'גובה הגלגל כולל התושבת (מ"מ)', type: 'number', min: 60, max: 200 },
     ] },
-  { id: 'trolley', icon: '🗑️', name: 'עגלת מטבח לפחים ולכלי חשמל', desc: 'שולחן על גלגלים: תא לשני פחים מאחורי דלת שנפתחת כלפי מעלה, ולידו תא פתוח למיקסר ולבלנדר — גוררים לשקע כשצריך.', base: 'kitchen-trolley',
+  { id: 'trolley', icon: '🗑️', name: 'עגלת מטבח: פחים מתחת, מדפים מעל', desc: 'שולחן פתוח על גלגלים: הפחים עומדים מתחת עם כל הגובה לפתוח מכסה, והרגליים האחוריות נושאות מדף או שניים מעל המשטח למיקסר ולבלנדר.', base: 'kitchen-trolley',
     features: [
-      { param: 'binW', label: 'רוחב פנימי לפחים (מ"מ)', type: 'number', min: 350, max: 1000 },
-      { param: 'shelfZ', label: 'מדף בתא הכלים — גובה פני המדף מהרצפה (0 = בלי)', type: 'number', min: 0, max: 800 },
-      { param: 'endWall', label: 'דופן קרשים בקצה', type: 'choice', options: [{ label: 'בלי', value: 0 }, { label: 'בצד הפחים', value: 1 }, { label: 'בשני הקצוות', value: 2 }] },
+      { param: 'shelves', label: 'מדפים מעל המשטח', type: 'choice', options: [{ label: 'בלי', value: 0 }, { label: 'מדף אחד', value: 1 }, { label: 'שני מדפים', value: 2 }] },
+      { param: 'shelfUp', label: 'גובה פנוי מתחת לכל מדף (מ"מ)', type: 'number', min: 250, max: 600 },
     ] },
   { id: 'jig', icon: '📐', name: 'התקן חיתוך למסור עגול', desc: 'מסילת T לחיתוך ישר וניצב: בסיס, סרגל למסור וווו שנצמד לקרש. נמדד לפי המסור שלך.', base: 'crosscut-jig',
     features: [
